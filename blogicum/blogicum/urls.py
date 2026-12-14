@@ -12,7 +12,5 @@ urlpatterns = [
     path('auth/', include('django.contrib.auth.urls')),
     path('auth/registration/', registration, name='registration'),
     path('pages/', include('pages.urls', namespace='pages')),
-    # Урлы приложения blog подключаются именно таким образом и никак иначе,
-    # поэтому они идут в самом конце.
     path('', include('blog.urls', namespace='blog')),
 ]
